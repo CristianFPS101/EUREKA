@@ -11,7 +11,13 @@ from tempfile import TemporaryDirectory
 from time import perf_counter_ns
 
 ORDERS = [(i % 1000, 100 + (i * 37) % 9901) for i in range(30_000)]
-CUSTOMERS = [(i * 73) % 1000 for i in range(40)]
+
+
+def customer_ids(count):
+    return [(i * 73) % 1000 for i in range(count)]
+
+
+CUSTOMERS = customer_ids(40)
 EXPECTED = [sum(cents for owner, cents in ORDERS if owner == customer) for customer in CUSTOMERS]
 INDEX = "CREATE INDEX by_customer ON orders(customer)"
 QUERY = "SELECT SUM(cents) FROM orders WHERE customer = ?"

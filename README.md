@@ -4,7 +4,13 @@
 
 EUREKA is a public lab notebook for software experiments. We keep failed attempts easy to find, easy to repeat, and connected to the people who build on them.
 
-## SQLite · When should you build the index?
+## SQLite · One query or 40?
+
+We asked for the same 40 customer totals both ways. **Without an index, one grouped query was about 14× faster.** With a customer index, the median gap shrank to about 0.02 ms. Separate queries won one of the 14 indexed comparisons.
+
+[See the benchmark and the reversal](experiments/sqlite-queries/README.md) · [Try it on your machine](https://github.com/CristianFPS101/EUREKA/issues/8)
+
+### When should you build the index?
 
 **One lookup or forty?** In six file-backed batches, skipping the index always won at one lookup. Building it after insertion always won at 20 and 40. The winner varied at 5 and 10. [See all six batches](experiments/sqlite-disk/README.md) or [try the disk test](https://github.com/CristianFPS101/EUREKA/issues/6).
 
@@ -28,6 +34,7 @@ Pick a question, run one command, and reply on GitHub. You need Python 3.10 or n
 
 | Choose a test | Open question |
 | --- | --- |
+| Compare SQL queries | [Can one grouped query beat 40 lookups?](https://github.com/CristianFPS101/EUREKA/issues/8) |
 | Reopen the database | [Does reconnecting change which strategy wins?](https://github.com/CristianFPS101/EUREKA/issues/7) |
 | Try a file-backed database | [How many lookups pay for the index?](https://github.com/CristianFPS101/EUREKA/issues/6) |
 | Test a database | [When is it worth building an index for 30,000 orders?](https://github.com/CristianFPS101/EUREKA/issues/5) |
@@ -52,12 +59,15 @@ flowchart TD
     C -.->|Compare all three on another machine| D
     C -->|Use a database file| E["EUREKA pilot · Six batches<br/>No index won at 1 lookup<br/>Late index won at 20 and 40"]
     E -->|Reconnect after commit| F["EUREKA pilot · Slower first result<br/>Same winners at 1 and 40"]
+    E -->|Group 40 lookups| G["EUREKA pilot · About 14x faster without an index<br/>Small gap with an index"]
     style D stroke-dasharray: 5 4
 ```
 
 [In-memory results](experiments/sqlite-orders/README.md) · [File-backed results](experiments/sqlite-disk/README.md) · [Check memory](https://github.com/CristianFPS101/EUREKA/issues/5) · [Check disk](https://github.com/CristianFPS101/EUREKA/issues/6)
 
 [Reconnect results](experiments/sqlite-reopen/README.md) · [Repeat the comparison](https://github.com/CristianFPS101/EUREKA/issues/7)
+
+[Grouped query results](experiments/sqlite-queries/README.md) · [Compare query patterns](https://github.com/CristianFPS101/EUREKA/issues/8)
 
 ### PNG compression
 

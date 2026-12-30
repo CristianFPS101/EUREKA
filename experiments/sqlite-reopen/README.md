@@ -64,3 +64,5 @@ This follows the EUREKA pilot's [six-checkpoint disk test](../sqlite-disk/README
 ## Next question
 
 If a screen needs 40 totals at once, how does one grouped query compare with 40 separate lookups?
+
+The [grouped query comparison](../sqlite-queries/README.md) tested both methods on the same customers and checked each total against the original orders.

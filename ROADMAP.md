@@ -58,6 +58,12 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 
 ## 8. Compare query patterns
 
-- [ ] Compare 40 individual lookups with one grouped query for the same customers. Verify that both return identical totals.
+- [x] Compare [40 individual lookups with one grouped query](experiments/sqlite-queries/README.md) and verify both against the same customer totals.
+- [x] Publish [28 comparisons](experiments/sqlite-queries/results.csv) and [rerun instructions](https://github.com/CristianFPS101/EUREKA/issues/8).
+- [ ] Check whether the indexed results reverse on another machine.
+
+## 9. Vary the number of customers
+
+- [ ] Compare individual and grouped queries for 1, 5, 10, 40 and 100 customers with the same underlying orders.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

@@ -44,7 +44,9 @@ On this machine, grouping helped most when the database lacked a customer index.
 
 ## Related work
 
-The [reconnect experiment](../sqlite-reopen/README.md) asked whether a dashboard could get the same 40 totals with one query. This comparison keeps the connection open and varies the query shape. [Share both rows](../../CONTRIBUTING.md) with the version line.
+The [reconnect experiment](../sqlite-reopen/README.md) asked whether a dashboard could get the same 40 totals with one query. This comparison keeps the connection open and varies the query shape. [Share both rows in issue #8](https://github.com/CristianFPS101/EUREKA/issues/8) with the version line.
+
+Two subsequent ZIP checks are separate from the 28 measurements above. The indexed Python 3.13 check also favored separate lookups (0.4185 ms versus 0.4361 ms). On Python 3.12, grouping led by just 0.0015 ms.
 
 ## Next question
 

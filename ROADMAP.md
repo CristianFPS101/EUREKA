@@ -32,8 +32,9 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 
 ## 4. Open the pilot
 
-- [ ] Publish a five-minute contribution guide and three open questions.
+- [x] Publish a [five-minute contribution guide](CONTRIBUTING.md#five-minute-pilot) and [three open questions](README.md#join-the-five-minute-pilot).
 - [ ] Collect five experiment reports from at least three people.
-- [ ] Ask who avoided repeating a mistake and which report helped. Publish the first concrete example.
+- [x] Ask contributors which report helped them avoid repeating a mistake.
+- [ ] Publish the first concrete example with the contributor's permission.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

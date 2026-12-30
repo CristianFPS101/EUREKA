@@ -4,6 +4,18 @@
 
 EUREKA is a public lab notebook for software experiments. We keep failed attempts easy to find, easy to repeat, and connected to the people who build on them.
 
+## Join the five-minute pilot
+
+Pick a question, run one command, and reply on GitHub. You need Python 3.10 or newer. [Follow the five-minute guide](CONTRIBUTING.md#five-minute-pilot).
+
+| Choose a test | Open question |
+| --- | --- |
+| Repeat a result | [Do all nine gzip levels still tie on your machine?](https://github.com/CristianFPS101/EUREKA/issues/2) |
+| Change the image | [Does swapping the sunset for a solid color break the tie?](https://github.com/CristianFPS101/EUREKA/issues/3) |
+| Try a different format | [How much space does compact JSON save after gzip?](https://github.com/CristianFPS101/EUREKA/issues/4) |
+
+Did a report save you from repeating a mistake? Tell us which report helped and what you did differently in your reply.
+
 ## Discovery graph
 
 We tried to save space by running gzip on a PNG. The file **grew by 33 bytes**. Would another compression level help?

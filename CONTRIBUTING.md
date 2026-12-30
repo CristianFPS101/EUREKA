@@ -1,5 +1,32 @@
 # Contributing to EUREKA
 
+## Five-minute pilot
+
+You need Python 3.10 or newer and a GitHub account to comment. No Git, extra packages, or pull request required.
+
+**Minute 1 — Pick one question.** Open the issue you want to answer. Keep it open for your reply.
+
+| Question | Command |
+| --- | --- |
+| [Do the nine levels tie?](https://github.com/CristianFPS101/EUREKA/issues/2) | `python experiments/gzip-png/check.py --compare-levels` |
+| [What changes with a solid color?](https://github.com/CristianFPS101/EUREKA/issues/3) | `python experiments/gzip-png/check.py --flat --compare-levels` |
+| [How much does compact JSON save?](https://github.com/CristianFPS101/EUREKA/issues/4) | `python experiments/gzip-json/check.py` |
+
+**Minutes 2–3 — Run the test.** [Download the pilot ZIP](https://github.com/CristianFPS101/EUREKA/archive/bf4eb7f83fccfecda6c0f1255c235ddcae1936a6.zip) and extract it. Open a terminal in the extracted folder containing `README.md`. Review the script linked in the issue. Run the command from your row. If needed, replace `python` with `py` on Windows or `python3` on macOS or Linux.
+
+**Minutes 4–5 — Comment on your chosen issue.** Copy this outline into a comment. Include all the output, even if the result surprised you.
+
+```text
+I ran the linked pilot ZIP with these changes (or none):
+My command:
+My output, including the version line:
+My answer to the question:
+```
+
+If you got stuck, share the first failing step and error instead. Remove private paths, names, and credentials. If a previous report saved you work, link it and tell us what you skipped.
+
+The issue identifies the exact revision. A maintainer will link useful results back to the experiment and credit the contributor's public handle. One comment is enough for the pilot.
+
 ## Repeat an experiment
 
 1. Pick a report, such as [gzip on a PNG](experiments/gzip-png/README.md). Read the code before running it.

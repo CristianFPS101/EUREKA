@@ -53,3 +53,5 @@ This starts EUREKA's database experiments. [Share a rerun in issue #5](https://g
 ## Next question
 
 What changes if we keep the data and queries fixed but use a disk-backed database? The current test excludes disk writes and filesystem sync costs.
+
+The [file-backed follow-up](../sqlite-disk/README.md) measured total elapsed time at six lookup counts. The winner changed with the number of queries.

@@ -45,7 +45,7 @@ These are repeated trials on one machine. Queries follow the import on the same 
 
 ## Related work
 
-The EUREKA pilot extended the [original comparison](../sqlite-orders/README.md) with file storage and cumulative timings. The original report measured the load and query batch separately. [Share your results](../../CONTRIBUTING.md) with the version line and all six rows.
+The EUREKA pilot extended the [original comparison](../sqlite-orders/README.md) with file storage and cumulative timings. The original report measured the load and query batch separately. [Share your results in issue #6](https://github.com/CristianFPS101/EUREKA/issues/6) with the version line and all six rows.
 
 ## Next question
 

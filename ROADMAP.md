@@ -43,6 +43,12 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 - [x] Compare building the index before and after insertion, including construction time.
 - [x] Publish a [one-command rerun](https://github.com/CristianFPS101/EUREKA/issues/5) and verify the download.
 - [ ] Check whether another machine produces the same ordering.
-- [ ] Repeat the comparison with a disk-backed database.
+
+## 6. Find when indexing pays off
+
+- [x] Repeat the [comparison with file-backed SQLite](experiments/sqlite-disk/README.md) at six lookup counts.
+- [x] Publish [six batches of measurements](experiments/sqlite-disk/results.csv) and a [one-command rerun](https://github.com/CristianFPS101/EUREKA/issues/6).
+- [ ] Compare results from another machine.
+- [ ] Test whether reopening the database before the first lookup changes the outcome.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

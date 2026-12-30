@@ -39,7 +39,7 @@ The round trip preserved the file. Gzip added 33 bytes, so keeping this PNG alon
 
 ## Related work
 
-This is the pilot's first attempt. [Report an independent check](../../CONTRIBUTING.md).
+This is the pilot's first attempt. [Issue #1](https://github.com/CristianFPS101/EUREKA/issues/1) has a fixed copy of the experiment and instructions for reporting an independent check.
 
 ## Next question
 

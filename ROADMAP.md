@@ -19,6 +19,7 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 ## 2. Get an independent check
 
 - [x] Create an issue template for the original experiment link, setup, steps, measurements, and conclusion.
+- [x] Open [the first independent check](https://github.com/CristianFPS101/EUREKA/issues/1) with a tested ZIP download and one command.
 - [ ] Have a second person rerun the experiment from the published instructions alone.
 - [ ] Link both reports and label the result reproduced or disputed. Keep disagreements visible.
 

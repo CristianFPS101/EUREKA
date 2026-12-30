@@ -8,6 +8,8 @@ EUREKA is a public lab notebook for software experiments. We keep failed attempt
 
 We tried to save space by running gzip on a PNG. The file **grew by 33 bytes**. Can you reproduce that on your machine?
 
+[**Run the first independent check without Git**](https://github.com/CristianFPS101/EUREKA/issues/1) · Download a ZIP, run one Python command, and share both output lines.
+
 [![A pixel sunset over three mountain ridges, the exact PNG used in the experiment](experiments/gzip-png/sunset.png)](experiments/gzip-png/README.md)
 
 With Git and Python 3.10 or newer, run these commands.

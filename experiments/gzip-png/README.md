@@ -44,3 +44,5 @@ This is the pilot's first attempt. [Issue #1](https://github.com/CristianFPS101/
 ## Next question
 
 Does changing only the gzip level from 9 to 1 affect the size of the result?
+
+[The EUREKA pilot tested levels 1 through 9](../gzip-levels/README.md). Every level produced the same byte count for this PNG.

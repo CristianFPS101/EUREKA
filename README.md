@@ -4,9 +4,25 @@
 
 EUREKA is a public lab notebook for software experiments. We keep failed attempts easy to find, easy to repeat, and connected to the people who build on them.
 
-## Try the first experiment
+## Discovery graph
 
-We tried to save space by running gzip on a PNG. The file **grew by 33 bytes**. Can you reproduce that on your machine?
+We tried to save space by running gzip on a PNG. The file **grew by 33 bytes**. Would another compression level help?
+
+```mermaid
+flowchart TD
+    A["First attempt · EUREKA pilot<br/>Gzip level 9 added 33 bytes"]
+    B["Follow-up · EUREKA pilot<br/>Levels 1–9 all added 33 bytes"]
+    C["Independent check · Issue 1<br/>Awaiting a contributor"]
+    A -->|Change only the level| B
+    A -.->|Repeat the original test| C
+    style C stroke-dasharray: 5 4
+```
+
+[First attempt](experiments/gzip-png/README.md) · [Compare nine levels](experiments/gzip-levels/README.md) · [Independent check](https://github.com/CristianFPS101/EUREKA/issues/1)
+
+For this PNG, keeping the original saves 33 bytes at every level we tested. The dashed branch is open. Can you reproduce the first result on your machine?
+
+## Try the first experiment
 
 [**Run the first independent check without Git**](https://github.com/CristianFPS101/EUREKA/issues/1) · Download a ZIP, run one Python command, and share both output lines.
 

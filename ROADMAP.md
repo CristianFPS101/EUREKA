@@ -25,9 +25,10 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 
 ## 3. Show how one attempt leads to another
 
-- [ ] Change one variable, such as the input file format. Keep the originals available for comparison.
-- [ ] Draw a small Mermaid graph in the README linking the first attempt, independent check, and follow-up.
-- [ ] Credit each contributor beside their result.
+- [x] Change only the [gzip level](experiments/gzip-levels/README.md) and preserve the [original report](experiments/gzip-png/README.md).
+- [x] Draw a [discovery graph](README.md#discovery-graph) linking both attempts and the open independent check.
+- [x] Credit the EUREKA pilot beside each measurement in the graph.
+- [ ] Add the independent tester's credit and report when a comparable rerun arrives.
 
 ## 4. Open the pilot
 

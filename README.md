@@ -6,6 +6,18 @@ EUREKA is a public lab notebook for software experiments. We keep failed attempt
 
 ## SQLite · When does grouping help?
 
+**Same 40 customer IDs, different winner.** Grouping won all 12 comparisons when each frequent buyer had 30 orders. At 240 orders per buyer, it won just two. The reversal repeated on a second run.
+
+| Grouped wins for 40 customers | Even orders | Uneven orders | Uneven rerun |
+| --- | ---: | ---: | ---: |
+| Frequent buyers | 12/12 | 2/12 | 0/12 |
+| Mixed group | 11/12 | 3/12 | 10/12 |
+| Occasional buyers | 11/12 | 12/12 | 12/12 |
+
+The mixed group changed direction on the rerun. [Read the results and limitations](experiments/sqlite-skew/README.md) · [Try the uneven workload](https://github.com/CristianFPS101/EUREKA/issues/11)
+
+### Changing the number of customers
+
 **The apparent crossover moved on a rerun.** With a customer index, grouping first won a majority at 25 customers. Repeating the test moved that point to 30. At 35 and 40, both Python versions favored grouping in both rounds.
 
 [See the balanced test and reversal](experiments/sqlite-crossover/README.md) · [Try the seven sizes](https://github.com/CristianFPS101/EUREKA/issues/10)
@@ -51,6 +63,7 @@ Pick a question, run one command, and reply on GitHub. You need Python 3.10 or n
 
 | Choose a test | Open question |
 | --- | --- |
+| Change orders per buyer | [Do frequent buyers change which query wins?](https://github.com/CristianFPS101/EUREKA/issues/11) |
 | Rotate the test order | [Does the indexed crossover repeat?](https://github.com/CristianFPS101/EUREKA/issues/10) |
 | Change the number of customers | [When does grouping start to win?](https://github.com/CristianFPS101/EUREKA/issues/9) |
 | Compare SQL queries | [Can one grouped query beat 40 lookups?](https://github.com/CristianFPS101/EUREKA/issues/8) |
@@ -81,6 +94,7 @@ flowchart TD
     E -->|Group 40 lookups| G["EUREKA pilot · About 14x faster without an index<br/>Small gap with an index"]
     G -->|Vary customer count| H["EUREKA pilot · With an index<br/>Grouped wins rose from 3/12 at 10<br/>to 10/12 at 40"]
     H -->|Balance the test order| I["EUREKA pilot · First majority at 25<br/>Rerun shifted it to 30"]
+    I -->|Concentrate orders among frequent buyers| J["EUREKA pilot · 40 frequent buyers<br/>Grouped wins fell from 12/12 to 2/12"]
     style D stroke-dasharray: 5 4
 ```
 
@@ -93,6 +107,8 @@ flowchart TD
 [Customer count results](experiments/sqlite-counts/README.md) · [Try five sizes](https://github.com/CristianFPS101/EUREKA/issues/9)
 
 [Balanced query comparison](experiments/sqlite-crossover/README.md) · [Repeat the seven-size test](https://github.com/CristianFPS101/EUREKA/issues/10)
+
+[Uneven orders](experiments/sqlite-skew/README.md) · [Compare customer groups](https://github.com/CristianFPS101/EUREKA/issues/11)
 
 ### PNG compression
 

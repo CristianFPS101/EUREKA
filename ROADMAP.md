@@ -76,6 +76,12 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 
 ## 11. Vary orders per customer
 
-- [ ] Compare evenly distributed orders with a workload where a few customers account for most orders. Keep the total number of orders fixed.
+- [x] Compare [even and uneven workloads](experiments/sqlite-skew/README.md) with 30,000 orders and the same 40 customer IDs per group.
+- [x] Publish [72 comparisons](experiments/sqlite-skew/results.csv), the mixed group's reversal on rerun and [instructions](https://github.com/CristianFPS101/EUREKA/issues/11).
+- [ ] Test the frequent-buyer reversal on another machine.
+
+## 12. Isolate insertion order
+
+- [ ] Keep customer IDs and amounts fixed. Compare interleaved orders with orders inserted together by customer.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

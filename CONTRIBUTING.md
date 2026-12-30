@@ -8,6 +8,7 @@ You need Python 3.10 or newer and a GitHub account to comment. No Git, extra pac
 
 | Question | Command |
 | --- | --- |
+| [Do frequent buyers change which query wins?](https://github.com/CristianFPS101/EUREKA/issues/11) | `python experiments/sqlite-orders/compare_skew.py` |
 | [Does the indexed crossover repeat?](https://github.com/CristianFPS101/EUREKA/issues/10) | `python experiments/sqlite-orders/compare_queries.py --crossover` |
 | [When does grouping start to win?](https://github.com/CristianFPS101/EUREKA/issues/9) | `python experiments/sqlite-orders/compare_queries.py --sweep` |
 | [Can one grouped query beat 40 lookups?](https://github.com/CristianFPS101/EUREKA/issues/8) | `python experiments/sqlite-orders/compare_queries.py` |

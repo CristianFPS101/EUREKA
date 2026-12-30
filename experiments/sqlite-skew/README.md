@@ -48,9 +48,24 @@ The test changes which customer owns each order. That also changes where each cu
 
 **Agreement rule** — Compare the two rows for each group. On one run, four or more grouped wins out of six means a grouped majority. Report any reversals, ties or failed checks. The key question is whether the frequent group loses its grouped majority while the occasional group retains it.
 
+## Did the result repeat?
+
+We reran the published ZIP once per Python version on the same machine. These checks are separate from the original 72 comparisons. Each cell counts grouped wins out of six.
+
+| Group | Distribution | Python 3.12 | Python 3.13 |
+| --- | --- | ---: | ---: |
+| frequent | even | 6 | 6 |
+| frequent | skewed | 0 | 0 |
+| mixed | even | 6 | 6 |
+| mixed | skewed | 4 | 6 |
+| occasional | even | 5 | 6 |
+| occasional | skewed | 6 | 6 |
+
+The frequent-buyer reversal repeated. Grouping also won every uneven occasional-buyer comparison again. The uneven mixed result flipped from 3/12 to 10/12 grouped wins. We cannot recommend a query pattern for that group from these runs.
+
 ## Related work
 
-This extends the EUREKA pilot's [indexed comparison](../sqlite-crossover/README.md). [Share your version line and all six rows](../../CONTRIBUTING.md).
+This extends the EUREKA pilot's [indexed comparison](../sqlite-crossover/README.md). [Share your version line and all six rows in issue #11](https://github.com/CristianFPS101/EUREKA/issues/11).
 
 ## Next question
 

@@ -64,3 +64,5 @@ The EUREKA pilot kept the [same indexed workload](../sqlite-counts/README.md) an
 ## Next question
 
 Do the same query patterns win when the requested customers have very different numbers of orders?
+
+The [uneven workload test](../sqlite-skew/README.md) found a repeatable reversal for frequent buyers on the pilot machine. The mixed group changed direction on the rerun.

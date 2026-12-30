@@ -1,5 +1,7 @@
 # Contributing to EUREKA
 
+**First time here?** [Run the sunset test and comment in issue #1](https://github.com/CristianFPS101/EUREKA/issues/1). The fixed ZIP identifies the revision. Paste both lines from your own run and mention any changes. No second issue is needed.
+
 ## Five-minute pilot
 
 You need Python 3.10 or newer and a GitHub account to comment. No Git, extra packages, or pull request required.
@@ -52,6 +54,8 @@ If the instructions fail, choose **Blocked** and describe the first step that fa
 Use public handles for credit. Share only material you have permission to publish. Remove credentials, private paths, and personal data from logs. Keep pilot tests local and safe to run without elevated permissions.
 
 ## Reviewing evidence
+
+For a comment on issue #1, confirm that someone other than the original experimenter ran the pinned test. Check the version line, the 34,263-byte input, and the reported size change. Ask about missing details before assigning a status. Link the specific comment under **Related work** in the PNG report. Credit the public handle unless the tester opts out. Record the outcome in the discovery graph and roadmap.
 
 Before merging, check that the input is available, the commands work, and the claim stays within the measurements. A missed target is a valid result.
 

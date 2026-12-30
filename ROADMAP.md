@@ -2,6 +2,8 @@
 
 **First milestone** — A stranger can reproduce a failed experiment, improve it, and credit the original contributor.
 
+**Current priority** — Get one independent [sunset test reply](https://github.com/CristianFPS101/EUREKA/issues/1). Review the measurements, credit the tester and link their comment from the report. Keep the next benchmark on hold while we recruit the first contributor.
+
 Start with one public GitHub repository. Use Markdown, issues, and pull requests until contributors need more.
 
 ## 0. Foundation

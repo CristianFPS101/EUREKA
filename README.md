@@ -4,6 +4,28 @@
 
 EUREKA is a public lab notebook for software experiments. We keep failed attempts easy to find, easy to repeat, and connected to the people who build on them.
 
+## Start here · Can you shrink this sunset?
+
+[![A pixel sunset over three mountain ridges, the PNG used in the experiment](experiments/gzip-png/sunset.png)](https://github.com/CristianFPS101/EUREKA/issues/1)
+
+We tried to save space by running gzip on this PNG. **Can you check what happens on your computer?**
+
+1. [Download the fixed test ZIP](https://github.com/CristianFPS101/EUREKA/archive/f97343750b167039469295075e273189468761b8.zip) and extract it. Open a terminal in the folder containing `README.md`.
+2. [Review the script](https://github.com/CristianFPS101/EUREKA/blob/f97343750b167039469295075e273189468761b8/experiments/gzip-png/check.py), then run it with Python 3.10 or newer.
+
+   ```sh
+   python experiments/gzip-png/check.py
+   ```
+
+3. **[Paste your two output lines in issue #1](https://github.com/CristianFPS101/EUREKA/issues/1)**. That’s the whole contribution. If you get stuck, tell us which step failed.
+
+No Git or extra packages needed. Use `py` or `python3` if that’s your Python command. We credit independent checks whether they confirm or challenge the original result.
+
+[Other tests](#join-the-five-minute-pilot) · [Discovery graph](#discovery-graph) · [Submit your own experiment](CONTRIBUTING.md#add-a-new-attempt)
+
+<details>
+<summary>Explore the SQLite results</summary>
+
 ## SQLite · When does grouping help?
 
 **Same 40 customer IDs, different winner.** Grouping won all 12 comparisons when each frequent buyer had 30 orders. At 240 orders per buyer, it won just two. The reversal repeated on a second run.
@@ -56,6 +78,8 @@ We loaded 30,000 orders, then looked up 40 customer totals. Skipping the index w
 | After inserts | 15.056 ms | 0.305 ms |
 
 These are medians from six in-memory trials per strategy on one Windows machine with Python 3.13.18. [Read the two comparisons](experiments/sqlite-orders/README.md) or [try them on your machine](https://github.com/CristianFPS101/EUREKA/issues/5).
+
+</details>
 
 ## Join the five-minute pilot
 
@@ -130,11 +154,7 @@ For this PNG, keeping the original saves 33 bytes at every level we tested. The 
 
 ## Try the first experiment
 
-[**Run the first independent check without Git**](https://github.com/CristianFPS101/EUREKA/issues/1) · Download a ZIP, run one Python command, and share both output lines.
-
-[![A pixel sunset over three mountain ridges, the exact PNG used in the experiment](experiments/gzip-png/sunset.png)](experiments/gzip-png/README.md)
-
-With Git and Python 3.10 or newer, run these commands.
+For the fixed ZIP, [reply directly in issue #1](https://github.com/CristianFPS101/EUREKA/issues/1). To test the latest version with Git and Python 3.10 or newer, run these commands instead.
 
 ```sh
 git clone https://github.com/CristianFPS101/EUREKA.git

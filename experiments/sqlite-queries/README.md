@@ -51,3 +51,5 @@ Two subsequent ZIP checks are separate from the 28 measurements above. The index
 ## Next question
 
 How many customers must a dashboard request before grouping helps consistently? Keep the database fixed and try 1, 5, 10, 40 and 100 customers.
+
+The [five-size comparison](../sqlite-counts/README.md) found consistent wins without an index from five customers onward at the sizes tested. Indexed results varied at every size.

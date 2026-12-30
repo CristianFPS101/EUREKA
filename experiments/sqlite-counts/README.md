@@ -49,7 +49,7 @@ Five was the smallest tested size with unanimous unindexed wins. We did not test
 
 ## Related work
 
-This extends the EUREKA pilot's [original query comparison](../sqlite-queries/README.md). The default command still tests 40 customers. [Share your sweep](../../CONTRIBUTING.md) with the version line and both index settings.
+This extends the EUREKA pilot's [original query comparison](../sqlite-queries/README.md). The default command still tests 40 customers. [Share your sweep in issue #9](https://github.com/CristianFPS101/EUREKA/issues/9) with the version line and both index settings.
 
 ## Next question
 

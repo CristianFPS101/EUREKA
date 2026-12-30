@@ -64,6 +64,12 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 
 ## 9. Vary the number of customers
 
-- [ ] Compare individual and grouped queries for 1, 5, 10, 40 and 100 customers with the same underlying orders.
+- [x] Compare [individual and grouped queries](experiments/sqlite-counts/README.md) for 1, 5, 10, 40 and 100 customers with the same underlying orders.
+- [x] Publish [120 comparisons](experiments/sqlite-counts/results.csv) and [rerun instructions](https://github.com/CristianFPS101/EUREKA/issues/9).
+- [ ] Check the indexed results on another machine.
+
+## 10. Test the gap between 10 and 40 customers
+
+- [ ] Compare indexed lookups at five-customer intervals from 10 to 40. Balance the order of the sizes to check whether it changes the result.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

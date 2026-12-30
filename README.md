@@ -4,7 +4,18 @@
 
 EUREKA is a public lab notebook for software experiments. We keep failed attempts easy to find, easy to repeat, and connected to the people who build on them.
 
-## SQLite · One query or 40?
+## SQLite · When does grouping help?
+
+We tested 1, 5, 10, 40 and 100 customers. Without an index, grouping won every comparison at the four largest sizes. With an index, the winner varied.
+
+| Customer count | 1 | 5 | 10 | 40 | 100 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Grouped wins without an index | 7/12 | 12/12 | 12/12 | 12/12 | 12/12 |
+| Grouped wins with an index | 1/12 | 3/12 | 3/12 | 10/12 | 11/12 |
+
+[See all 120 comparisons](experiments/sqlite-counts/README.md) · [Test the five sizes](https://github.com/CristianFPS101/EUREKA/issues/9)
+
+### One query or 40?
 
 We asked for the same 40 customer totals both ways. **Without an index, one grouped query was about 14× faster.** With a customer index, the median gap shrank to about 0.02 ms. Separate queries won one of the 14 indexed comparisons.
 
@@ -34,6 +45,7 @@ Pick a question, run one command, and reply on GitHub. You need Python 3.10 or n
 
 | Choose a test | Open question |
 | --- | --- |
+| Change the number of customers | [When does grouping start to win?](https://github.com/CristianFPS101/EUREKA/issues/9) |
 | Compare SQL queries | [Can one grouped query beat 40 lookups?](https://github.com/CristianFPS101/EUREKA/issues/8) |
 | Reopen the database | [Does reconnecting change which strategy wins?](https://github.com/CristianFPS101/EUREKA/issues/7) |
 | Try a file-backed database | [How many lookups pay for the index?](https://github.com/CristianFPS101/EUREKA/issues/6) |
@@ -60,6 +72,7 @@ flowchart TD
     C -->|Use a database file| E["EUREKA pilot · Six batches<br/>No index won at 1 lookup<br/>Late index won at 20 and 40"]
     E -->|Reconnect after commit| F["EUREKA pilot · Slower first result<br/>Same winners at 1 and 40"]
     E -->|Group 40 lookups| G["EUREKA pilot · About 14x faster without an index<br/>Small gap with an index"]
+    G -->|Vary customer count| H["EUREKA pilot · With an index<br/>Grouped wins rose from 3/12 at 10<br/>to 10/12 at 40"]
     style D stroke-dasharray: 5 4
 ```
 
@@ -68,6 +81,8 @@ flowchart TD
 [Reconnect results](experiments/sqlite-reopen/README.md) · [Repeat the comparison](https://github.com/CristianFPS101/EUREKA/issues/7)
 
 [Grouped query results](experiments/sqlite-queries/README.md) · [Compare query patterns](https://github.com/CristianFPS101/EUREKA/issues/8)
+
+[Customer count results](experiments/sqlite-counts/README.md) · [Try five sizes](https://github.com/CristianFPS101/EUREKA/issues/9)
 
 ### PNG compression
 

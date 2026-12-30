@@ -50,3 +50,5 @@ The EUREKA pilot extended the [original comparison](../sqlite-orders/README.md) 
 ## Next question
 
 Would the same strategies win if the app closed the connection after commit and reopened the database before querying?
+
+[The reconnect comparison](../sqlite-reopen/README.md) found the same winners at one and 40 lookups in both modes.

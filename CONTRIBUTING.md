@@ -8,6 +8,7 @@ You need Python 3.10 or newer and a GitHub account to comment. No Git, extra pac
 
 | Question | Command |
 | --- | --- |
+| [What changes after reopening SQLite?](https://github.com/CristianFPS101/EUREKA/issues/7) | `python experiments/sqlite-orders/check.py --compare-reopen` |
 | [How many lookups pay for a file-backed index?](https://github.com/CristianFPS101/EUREKA/issues/6) | `python experiments/sqlite-orders/check.py --disk` |
 | [When should SQLite build an index?](https://github.com/CristianFPS101/EUREKA/issues/5) | `python experiments/sqlite-orders/check.py` |
 | [Do the nine levels tie?](https://github.com/CristianFPS101/EUREKA/issues/2) | `python experiments/gzip-png/check.py --compare-levels` |

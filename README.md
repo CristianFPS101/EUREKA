@@ -8,6 +8,8 @@ EUREKA is a public lab notebook for software experiments. We keep failed attempt
 
 **One lookup or forty?** In six file-backed batches, skipping the index always won at one lookup. Building it after insertion always won at 20 and 40. The winner varied at 5 and 10. [See all six batches](experiments/sqlite-disk/README.md) or [try the disk test](https://github.com/CristianFPS101/EUREKA/issues/6).
 
+**What if the app reconnects?** Reopening delayed the first result in [all 18 comparisons](experiments/sqlite-reopen/README.md). The same strategies still won at one and 40 lookups.
+
 ### Original in-memory experiment
 
 We loaded 30,000 orders, then looked up 40 customer totals. Skipping the index won the import race. The first 40 lookups more than erased that lead.
@@ -26,6 +28,7 @@ Pick a question, run one command, and reply on GitHub. You need Python 3.10 or n
 
 | Choose a test | Open question |
 | --- | --- |
+| Reopen the database | [Does reconnecting change which strategy wins?](https://github.com/CristianFPS101/EUREKA/issues/7) |
 | Try a file-backed database | [How many lookups pay for the index?](https://github.com/CristianFPS101/EUREKA/issues/6) |
 | Test a database | [When is it worth building an index for 30,000 orders?](https://github.com/CristianFPS101/EUREKA/issues/5) |
 | Repeat a result | [Do all nine gzip levels still tie on your machine?](https://github.com/CristianFPS101/EUREKA/issues/2) |
@@ -48,10 +51,13 @@ flowchart TD
     B -->|Delay index creation| C
     C -.->|Compare all three on another machine| D
     C -->|Use a database file| E["EUREKA pilot · Six batches<br/>No index won at 1 lookup<br/>Late index won at 20 and 40"]
+    E -->|Reconnect after commit| F["EUREKA pilot · Slower first result<br/>Same winners at 1 and 40"]
     style D stroke-dasharray: 5 4
 ```
 
 [In-memory results](experiments/sqlite-orders/README.md) · [File-backed results](experiments/sqlite-disk/README.md) · [Check memory](https://github.com/CristianFPS101/EUREKA/issues/5) · [Check disk](https://github.com/CristianFPS101/EUREKA/issues/6)
+
+[Reconnect results](experiments/sqlite-reopen/README.md) · [Repeat the comparison](https://github.com/CristianFPS101/EUREKA/issues/7)
 
 ### PNG compression
 

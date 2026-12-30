@@ -49,6 +49,15 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 - [x] Repeat the [comparison with file-backed SQLite](experiments/sqlite-disk/README.md) at six lookup counts.
 - [x] Publish [six batches of measurements](experiments/sqlite-disk/results.csv) and a [one-command rerun](https://github.com/CristianFPS101/EUREKA/issues/6).
 - [ ] Compare results from another machine.
-- [ ] Test whether reopening the database before the first lookup changes the outcome.
+
+## 7. Measure the cost of reopening SQLite
+
+- [x] Compare [keeping and reopening the connection](experiments/sqlite-reopen/README.md) after commit.
+- [x] Publish [six comparison batches](experiments/sqlite-reopen/results.csv) and [rerun instructions](https://github.com/CristianFPS101/EUREKA/issues/7).
+- [ ] Check whether the results hold on another machine.
+
+## 8. Compare query patterns
+
+- [ ] Compare 40 individual lookups with one grouped query for the same customers. Verify that both return identical totals.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

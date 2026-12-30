@@ -59,7 +59,7 @@ The two modes use separate imports. Even row 0 varies before the reconnect happe
 
 ## Related work
 
-This follows the EUREKA pilot's [six-checkpoint disk test](../sqlite-disk/README.md). [Share both tables](../../CONTRIBUTING.md) with the version line.
+This follows the EUREKA pilot's [six-checkpoint disk test](../sqlite-disk/README.md). [Share both tables in issue #7](https://github.com/CristianFPS101/EUREKA/issues/7) with the version line.
 
 ## Next question
 

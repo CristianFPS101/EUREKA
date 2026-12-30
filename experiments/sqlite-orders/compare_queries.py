@@ -26,9 +26,9 @@ def timed(db, query, reference):
     return elapsed / 1e6
 
 
-def compare(db, customers):
+def compare(db, customers, orders=ORDERS):
     reference = dict.fromkeys(customers, 0)
-    for owner, cents in ORDERS:
+    for owner, cents in orders:
         if owner in reference:
             reference[owner] += cents
     placeholders = ",".join("?" for _ in customers)

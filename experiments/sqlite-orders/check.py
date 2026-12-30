@@ -37,7 +37,7 @@ def measure(strategy, disk=False, reopen=False):
             return lookups(db, strategy, disk, start, loaded)
 
 
-def load_orders(db, strategy, disk):
+def load_orders(db, strategy, disk, orders=ORDERS):
     if disk:
         db.execute("PRAGMA journal_mode=DELETE")
         db.execute("PRAGMA synchronous=FULL")
@@ -46,7 +46,7 @@ def load_orders(db, strategy, disk):
     db.execute("BEGIN")
     if strategy == "before":
         db.execute(INDEX)
-    db.executemany("INSERT INTO orders VALUES (?, ?)", ORDERS)
+    db.executemany("INSERT INTO orders VALUES (?, ?)", orders)
     if strategy == "after":
         db.execute(INDEX)
     db.commit()

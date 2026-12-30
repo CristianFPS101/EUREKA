@@ -70,6 +70,12 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 
 ## 10. Test the gap between 10 and 40 customers
 
-- [ ] Compare indexed lookups at five-customer intervals from 10 to 40. Balance the order of the sizes to check whether it changes the result.
+- [x] Compare [seven indexed customer counts](experiments/sqlite-crossover/README.md) in both directions and rotate every size through every position.
+- [x] Publish [196 paired measurements](experiments/sqlite-crossover/results.csv), the reversal on rerun and [instructions](https://github.com/CristianFPS101/EUREKA/issues/10).
+- [ ] Compare the results with an independent run on another machine.
+
+## 11. Vary orders per customer
+
+- [ ] Compare evenly distributed orders with a workload where a few customers account for most orders. Keep the total number of orders fixed.
 
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

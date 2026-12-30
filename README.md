@@ -6,6 +6,12 @@ EUREKA is a public lab notebook for software experiments. We keep failed attempt
 
 ## SQLite · When does grouping help?
 
+**The apparent crossover moved on a rerun.** With a customer index, grouping first won a majority at 25 customers. Repeating the test moved that point to 30. At 35 and 40, both Python versions favored grouping in both rounds.
+
+[See the balanced test and reversal](experiments/sqlite-crossover/README.md) · [Try the seven sizes](https://github.com/CristianFPS101/EUREKA/issues/10)
+
+### Original five-size comparison
+
 We tested 1, 5, 10, 40 and 100 customers. Without an index, grouping won every comparison at the four largest sizes. With an index, the winner varied.
 
 | Customer count | 1 | 5 | 10 | 40 | 100 |
@@ -45,6 +51,7 @@ Pick a question, run one command, and reply on GitHub. You need Python 3.10 or n
 
 | Choose a test | Open question |
 | --- | --- |
+| Rotate the test order | [Does the indexed crossover repeat?](https://github.com/CristianFPS101/EUREKA/issues/10) |
 | Change the number of customers | [When does grouping start to win?](https://github.com/CristianFPS101/EUREKA/issues/9) |
 | Compare SQL queries | [Can one grouped query beat 40 lookups?](https://github.com/CristianFPS101/EUREKA/issues/8) |
 | Reopen the database | [Does reconnecting change which strategy wins?](https://github.com/CristianFPS101/EUREKA/issues/7) |
@@ -73,6 +80,7 @@ flowchart TD
     E -->|Reconnect after commit| F["EUREKA pilot · Slower first result<br/>Same winners at 1 and 40"]
     E -->|Group 40 lookups| G["EUREKA pilot · About 14x faster without an index<br/>Small gap with an index"]
     G -->|Vary customer count| H["EUREKA pilot · With an index<br/>Grouped wins rose from 3/12 at 10<br/>to 10/12 at 40"]
+    H -->|Balance the test order| I["EUREKA pilot · First majority at 25<br/>Rerun shifted it to 30"]
     style D stroke-dasharray: 5 4
 ```
 
@@ -83,6 +91,8 @@ flowchart TD
 [Grouped query results](experiments/sqlite-queries/README.md) · [Compare query patterns](https://github.com/CristianFPS101/EUREKA/issues/8)
 
 [Customer count results](experiments/sqlite-counts/README.md) · [Try five sizes](https://github.com/CristianFPS101/EUREKA/issues/9)
+
+[Balanced query comparison](experiments/sqlite-crossover/README.md) · [Repeat the seven-size test](https://github.com/CristianFPS101/EUREKA/issues/10)
 
 ### PNG compression
 

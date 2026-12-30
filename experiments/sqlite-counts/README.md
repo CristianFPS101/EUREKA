@@ -54,3 +54,5 @@ This extends the EUREKA pilot's [original query comparison](../sqlite-queries/RE
 ## Next question
 
 Does the indexed majority still change between 10 and 40 when we vary the order in which sizes run?
+
+The [balanced follow-up](../sqlite-crossover/README.md) found a shift in both rounds, but the first majority moved from 25 to 30 customers.

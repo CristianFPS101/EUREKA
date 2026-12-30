@@ -44,13 +44,22 @@ At 40 customers, one pair tied at 0.3415500 ms. The other 27 pairs produced 24 g
 
 The endpoint results held in both directions. At 25 customers the forward passes split evenly while grouping won 10 of 14 reverse passes. That difference alone cannot establish an order effect. Each Python version ran at a different time, and these repeated timings share a machine and warmed caches.
 
-Use 20–25 as a range worth testing on this workload. We did not measure 21–24, and even at 40 the grouped query sometimes lost.
+### Did the result repeat?
+
+We tested the published ZIP once more per Python version on the same machine. These validation runs are separate from the 196 pairs above. Each cell counts grouped wins out of 14.
+
+| Python | 10 | 15 | 20 | 25 | 30 | 35 | 40 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 3.12.16 | 2 | 4 | 7 | 5 | 8 | 12 | 12 |
+| 3.13.18 | 3 | 3 | 5 | 8 | 9 | 12 | 13 |
+
+At 25 customers the combined result flipped from 17/28 to 13/28 grouped wins. At 30, grouping won 17/28 in the rerun. The first majority moved from 25 to 30. Neither number is a reliable rule for switching queries. At 35 and 40, grouping won a majority for both versions in both rounds.
 
 **Agreement rule** — Add the forward and reverse win counts for each size. A strict majority requires at least eight grouped wins out of 14. For the original prediction, check for at least eight individual wins at 10 and eight grouped wins at 40. Subtract ties when counting individual wins. Report both endpoints and any split decisions.
 
 ## Related work
 
-The EUREKA pilot kept the [same indexed workload](../sqlite-counts/README.md) and varied the size order. [Share the version line and full table](../../CONTRIBUTING.md).
+The EUREKA pilot kept the [same indexed workload](../sqlite-counts/README.md) and varied the size order. [Share the version line and full table in issue #10](https://github.com/CristianFPS101/EUREKA/issues/10).
 
 ## Next question
 

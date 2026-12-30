@@ -8,11 +8,12 @@ You need Python 3.10 or newer and a GitHub account to comment. No Git, extra pac
 
 | Question | Command |
 | --- | --- |
+| [When should SQLite build an index?](https://github.com/CristianFPS101/EUREKA/issues/5) | `python experiments/sqlite-orders/check.py` |
 | [Do the nine levels tie?](https://github.com/CristianFPS101/EUREKA/issues/2) | `python experiments/gzip-png/check.py --compare-levels` |
 | [What changes with a solid color?](https://github.com/CristianFPS101/EUREKA/issues/3) | `python experiments/gzip-png/check.py --flat --compare-levels` |
 | [How much does compact JSON save?](https://github.com/CristianFPS101/EUREKA/issues/4) | `python experiments/gzip-json/check.py` |
 
-**Minutes 2–3 — Run the test.** [Download the pilot ZIP](https://github.com/CristianFPS101/EUREKA/archive/bf4eb7f83fccfecda6c0f1255c235ddcae1936a6.zip) and extract it. Open a terminal in the extracted folder containing `README.md`. Review the script linked in the issue. Run the command from your row. If needed, replace `python` with `py` on Windows or `python3` on macOS or Linux.
+**Minutes 2–3 — Run the test.** Download and extract the ZIP linked in your chosen issue. Each issue points to the version it tests. Open a terminal in the extracted folder containing `README.md`. Review the script linked in the issue. Run the command from your row. If needed, replace `python` with `py` on Windows or `python3` on macOS or Linux.
 
 **Minutes 4–5 — Comment on your chosen issue.** Copy this outline into a comment. Include all the output, even if the result surprised you.
 

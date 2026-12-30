@@ -37,4 +37,12 @@ Start with one public GitHub repository. Use Markdown, issues, and pull requests
 - [x] Ask contributors which report helped them avoid repeating a mistake.
 - [ ] Publish the first concrete example with the contributor's permission.
 
+## 5. Expand beyond compression
+
+- [x] Measure how a customer index changes [SQLite imports and searches](experiments/sqlite-orders/README.md).
+- [x] Compare building the index before and after insertion, including construction time.
+- [x] Publish a [one-command rerun](https://github.com/CristianFPS101/EUREKA/issues/5) and verify the download.
+- [ ] Check whether another machine produces the same ordering.
+- [ ] Repeat the comparison with a disk-backed database.
+
 **Decision point** — Build a searchable website only when contributors struggle to find related attempts. Until then, improve the examples and instructions.

@@ -48,7 +48,7 @@ Building the index before insertion cost 9.312 ms more during loading than build
 
 ## Related work
 
-This starts EUREKA's database experiments. [Share a rerun](../../CONTRIBUTING.md) with your versions and all three rows.
+This starts EUREKA's database experiments. [Share a rerun in issue #5](https://github.com/CristianFPS101/EUREKA/issues/5) with your versions and all three rows.
 
 ## Next question
 

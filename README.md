@@ -4,12 +4,25 @@
 
 EUREKA is a public lab notebook for software experiments. We keep failed attempts easy to find, easy to repeat, and connected to the people who build on them.
 
+## SQLite · When should you build the index?
+
+We loaded 30,000 orders, then looked up 40 customer totals. Skipping the index won the import race. The first 40 lookups more than erased that lead.
+
+| Index timing | Load including index | 40 lookups |
+| --- | ---: | ---: |
+| No index | 11.752 ms | 26.045 ms |
+| Before inserts | 24.368 ms | 0.320 ms |
+| After inserts | 15.056 ms | 0.305 ms |
+
+These are medians from six in-memory trials per strategy on one Windows machine with Python 3.13.18. [Read the two comparisons](experiments/sqlite-orders/README.md) or [try them on your machine](https://github.com/CristianFPS101/EUREKA/issues/5).
+
 ## Join the five-minute pilot
 
 Pick a question, run one command, and reply on GitHub. You need Python 3.10 or newer. [Follow the five-minute guide](CONTRIBUTING.md#five-minute-pilot).
 
 | Choose a test | Open question |
 | --- | --- |
+| Test a database | [When is it worth building an index for 30,000 orders?](https://github.com/CristianFPS101/EUREKA/issues/5) |
 | Repeat a result | [Do all nine gzip levels still tie on your machine?](https://github.com/CristianFPS101/EUREKA/issues/2) |
 | Change the image | [Does swapping the sunset for a solid color break the tie?](https://github.com/CristianFPS101/EUREKA/issues/3) |
 | Try a different format | [How much space does compact JSON save after gzip?](https://github.com/CristianFPS101/EUREKA/issues/4) |
@@ -17,6 +30,24 @@ Pick a question, run one command, and reply on GitHub. You need Python 3.10 or n
 Did a report save you from repeating a mistake? Tell us which report helped and what you did differently in your reply.
 
 ## Discovery graph
+
+### SQLite order import
+
+```mermaid
+flowchart TD
+    A["No index · EUREKA pilot<br/>Fastest load, slowest lookups"]
+    B["Index before inserts · EUREKA pilot<br/>Faster lookups, slower load"]
+    C["Index after inserts · EUREKA pilot<br/>Lower setup cost than indexing first"]
+    D["Independent check · Issue 5<br/>Awaiting a contributor"]
+    A -->|Add a customer index| B
+    B -->|Delay index creation| C
+    C -.->|Compare all three on another machine| D
+    style D stroke-dasharray: 5 4
+```
+
+[Benchmark and measurements](experiments/sqlite-orders/README.md) · [Independent check](https://github.com/CristianFPS101/EUREKA/issues/5)
+
+### PNG compression
 
 We tried to save space by running gzip on a PNG. The file **grew by 33 bytes**. Would another compression level help?
 
